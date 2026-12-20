@@ -1,5 +1,88 @@
 [
  {
+  "id": "case-yearend2026",
+  "eyebrow": "Case 14 · Year-end Party",
+  "title": {
+   "ko": "주식회사 더그림 · 법무법인 평온 2026 송년의 밤",
+   "en": "The Grim & Pyeongon Law Firm — Year-End Night 2026",
+   "zh": "The Grim与平温律师事务所 2026年终之夜"
+  },
+  "text": {
+   "ko": "두 회사가 함께한 합동 종무식과 송년의 밤(2026.12.18). 메인홀을 블랙 원탁과 레드 체어 사시로 꾸미고, 종무식 · 원탁 만찬에 이어 임창정 콘서트까지 한 층에서 진행했습니다. 공연이 시작되자 하객 모두가 별 응원봉을 들고 일어나 객석이 하나의 무대가 됐습니다.",
+   "en": "A joint year-end ceremony and party for two companies (18 December 2026). The Main Hall was dressed with black round tables and red chair sashes; the ceremony and a seated dinner were followed by a Lim Chang-jung concert, all on one floor — and when the show began, the whole room rose with star light sticks.",
+   "zh": "两家公司联合举办的年终仪式与年终之夜（2026.12.18）。主厅以黑色圆桌与红色椅背装饰，年终仪式、圆桌晚宴之后是林昌正演唱会，全部在同一层完成；演出开始时，全场宾客举起星形应援棒起立。"
+  },
+  "facts": [
+   {
+    "ko": "메인홀: 원탁 만찬 · 만석 · LED 무대",
+    "en": "Main Hall: round-table dinner, full house, LED stage",
+    "zh": "主厅：圆桌晚宴、满座、LED舞台"
+   },
+   {
+    "ko": "합동 종무식 · 진행자 무대",
+    "en": "Joint year-end ceremony on stage",
+    "zh": "联合年终仪式"
+   },
+   {
+    "ko": "임창정 콘서트 · 응원봉 · 블루/퍼플 무대 조명",
+    "en": "Lim Chang-jung concert, light sticks, blue & purple stage lighting",
+    "zh": "林昌正演唱会、应援棒、蓝紫舞台灯光"
+   },
+   {
+    "ko": "입구 포토월 「2026 송년의 밤」",
+    "en": "Year-End Night 2026 photo wall at the entrance",
+    "zh": "入口「2026年终之夜」拍照墙"
+   }
+  ],
+  "photos": [
+   {
+    "src": "yearend2026-006-every-seat-taken.jpg",
+    "alt": "2026 송년의 밤 — 빈자리 없는 메인홀",
+    "wide": false
+   },
+   {
+    "src": "yearend2026-001-main-hall-ready-for-the-night.jpg",
+    "alt": "2026 송년의 밤 — 세팅을 마친 메인홀",
+    "wide": false
+   },
+   {
+    "src": "yearend2026-003-the-year-end-night-photo-wall.jpg",
+    "alt": "2026 송년의 밤 — 2026 송년의 밤 포토월",
+    "wide": false
+   },
+   {
+    "src": "yearend2026-014-hosts-on-stage.jpg",
+    "alt": "2026 송년의 밤 — 무대 위 진행자",
+    "wide": false
+   },
+   {
+    "src": "yearend2026-005-dinner-under-radial-lights.jpg",
+    "alt": "2026 송년의 밤 — 방사형 조명 아래 만찬",
+    "wide": false
+   },
+   {
+    "src": "yearend2026-010-under-purple-light.jpg",
+    "alt": "2026 송년의 밤 — 보랏빛 조명 아래 무대",
+    "wide": false
+   },
+   {
+    "src": "yearend2026-009-a-sea-of-light-sticks.jpg",
+    "alt": "2026 송년의 밤 — 응원봉으로 물든 객석",
+    "wide": false
+   },
+   {
+    "src": "yearend2026-017-one-voice-one-room.jpg",
+    "alt": "2026 송년의 밤 — 무대 위 라이브",
+    "wide": false
+   },
+   {
+    "src": "yearend2026-020-the-hall-from-the-back.jpg",
+    "alt": "2026 송년의 밤 — 뒤에서 본 메인홀",
+    "wide": false
+   }
+  ]
+ },
+ {
   "id": "case-futurize26",
   "eyebrow": "Case 13 · Tech Conference",
   "title": {
