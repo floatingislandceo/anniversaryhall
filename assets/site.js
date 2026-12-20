@@ -84,7 +84,7 @@
 
   var ca=document.getElementById('copyAddr');
   if(ca) ca.addEventListener('click',function(){
-    var t='서울 서초구 반포동 650 세빛섬 채빛섬 1층 애니버셔리홀 (올림픽대로 2085-14)', old=ca.innerHTML;
+    var t='서울 서초구 반포동 650 세빛섬 채빛섬 1층 애니버셔리홀', old=ca.innerHTML;
     function done(){ca.textContent='✓';setTimeout(function(){ca.innerHTML=old},1500)}
     function fb(){var r=document.createRange();r.selectNodeContents(document.getElementById('addr'));var s=getSelection();s.removeAllRanges();s.addRange(r)}
     try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}
